@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Eng. Ahmed Osama Mahmoud | AI Engineering Student</title>
+  <meta name="description" content="Official portfolio of Ahmed Osama Mahmoud, AI Engineering student at Elsewedy University of Technology (SUT), interested in Artificial Intelligence, Python programming, and software development.">
+  <meta name="author" content="Ahmed Osama Mahmoud">
+  <meta name="robots" content="index, follow">
+  <meta name="googlebot" content="index, follow">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Ahmed Osama Mahmoud | AI & Technology Portfolio">
+  <meta property="og:description" content="Explore the projects and skills of Ahmed Osama Mahmoud in AI, Python, and software development.">
+  <meta name="theme-color" content="#050b18">
+  <link rel="canonical" href="https://ahmedhod500-prog.github.io/">
+  <style>
+    :root{--bg:#050b18;--panel:rgba(9,23,43,.82);--text:#eef7ff;--muted:#a8bdd5;--blue:#48aaff;--cyan:#5be7f2;--line:rgba(91,231,242,.17)}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;background:var(--bg);color:var(--text);font-family:Arial,Helvetica,sans-serif;line-height:1.7;overflow-x:hidden}
+    /* Animated AI technology background */
+    .tech-bg{position:fixed;inset:0;z-index:-2;overflow:hidden;pointer-events:none;background:radial-gradient(ellipse at 50% 15%,#102c50 0%,#071426 43%,#040914 100%)}
+    .tech-bg:before{content:"";position:absolute;inset:-30%;background:
+      radial-gradient(circle at 20% 30%,rgba(0,174,255,.22),transparent 22%),
+      radial-gradient(circle at 75% 40%,rgba(0,231,242,.15),transparent 24%),
+      radial-gradient(circle at 50% 80%,rgba(37,91,255,.16),transparent 25%);
+      animation:aurora 16s ease-in-out infinite alternate}
+    .tech-bg:after{content:"";position:absolute;inset:-50%;opacity:.28;background-image:linear-gradient(rgba(72,170,255,.13) 1px,transparent 1px),linear-gradient(90deg,rgba(72,170,255,.13) 1px,transparent 1px);background-size:58px 58px;transform:perspective(600px) rotateX(58deg) scale(1.5);transform-origin:center bottom;animation:gridmove 24s linear infinite}
+    .orb{position:absolute;width:8px;height:8px;border-radius:50%;background:#72f5ff;box-shadow:0 0 12px 4px rgba(91,231,242,.55),0 0 35px rgba(72,170,255,.5);opacity:.75;animation:float 12s ease-in-out infinite}
+    .orb:nth-child(1){left:12%;top:25%;animation-delay:-2s}.orb:nth-child(2){left:78%;top:22%;animation-delay:-7s;transform:scale(.7)}.orb:nth-child(3){left:65%;top:72%;animation-delay:-4s;transform:scale(1.3)}.orb:nth-child(4){left:28%;top:82%;animation-delay:-9s;transform:scale(.6)}.orb:nth-child(5){left:91%;top:53%;animation-delay:-5s;transform:scale(.8)}
+    @keyframes aurora{0%{transform:translate3d(-3%,-2%,0) rotate(0deg) scale(1)}100%{transform:translate3d(4%,3%,0) rotate(10deg) scale(1.15)}}
+    @keyframes gridmove{from{background-position:0 0}to{background-position:0 232px}}
+    @keyframes float{0%,100%{translate:0 0;opacity:.35}50%{translate:22px -42px;opacity:1}}
+    header{position:sticky;top:0;z-index:10;background:rgba(4,12,25,.78);backdrop-filter:blur(16px);border-bottom:1px solid var(--line)}
+    .wrap{width:min(1080px,92%);margin:auto}
+    nav{min-height:70px;display:flex;align-items:center;justify-content:space-between;gap:18px}
+    .brand{font-weight:800;letter-spacing:.5px}.brand span{color:var(--cyan)}
+    .navlinks{display:flex;gap:22px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--cyan)}
+    .hero{min-height:590px;padding:95px 0 75px;display:grid;grid-template-columns:1.35fr .65fr;align-items:center;gap:40px}
+    .eyebrow{color:var(--cyan);font-weight:700;letter-spacing:3px;text-transform:uppercase;font-size:12px}
+    h1{font-size:clamp(38px,6vw,66px);line-height:1.12;margin:14px 0}
+    h1 span{color:var(--blue);text-shadow:0 0 28px rgba(72,170,255,.35)}
+    .lead{color:var(--muted);font-size:18px;max-width:650px}
+    .actions{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+    .btn{display:inline-block;padding:11px 18px;border-radius:10px;font-weight:700;border:1px solid rgba(91,231,242,.55);background:linear-gradient(120deg,#126db9,#164a9c);box-shadow:0 0 24px rgba(32,144,255,.15)}
+    .btn.secondary{background:rgba(5,15,29,.55);border-color:var(--line);color:var(--text)}
+    .ai-core{width:min(270px,70vw);aspect-ratio:1;margin:auto;position:relative;display:grid;place-items:center;border-radius:50%;background:radial-gradient(circle,rgba(40,167,255,.22),rgba(7,21,42,.08) 58%,transparent 70%);filter:drop-shadow(0 0 35px rgba(40,167,255,.25))}
+    .ai-core:before,.ai-core:after{content:"";position:absolute;inset:8%;border:1px solid rgba(91,231,242,.55);border-radius:50%;box-shadow:0 0 25px rgba(91,231,242,.14),inset 0 0 25px rgba(91,231,242,.12);animation:spin 18s linear infinite}
+    .ai-core:after{inset:0 18%;transform:rotate(55deg);border-color:rgba(72,170,255,.7);animation:spin2 13s linear infinite}
+    .ai-symbol{font-size:76px;font-weight:800;letter-spacing:-7px;color:#d7faff;text-shadow:0 0 18px #48aaff,0 0 48px rgba(91,231,242,.8);animation:pulse 3s ease-in-out infinite}
+    @keyframes spin{to{transform:rotate(360deg)}}@keyframes spin2{to{transform:rotate(-305deg)}}@keyframes pulse{50%{transform:scale(1.08);text-shadow:0 0 28px #48aaff,0 0 65px rgba(91,231,242,.9)}}
+    section{padding:58px 0}
+    .section-title{font-size:30px;margin:0 0 8px}
+    .section-sub{color:var(--muted);margin:0 0 26px}
+    .panel{background:var(--panel);backdrop-filter:blur(12px);border:1px solid var(--line);border-radius:18px;padding:25px;box-shadow:0 14px 45px rgba(0,0,0,.16)}
+    .skills,.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
+    .skill{padding:18px;border-radius:13px;background:rgba(13,38,67,.72);border:1px solid var(--line);font-weight:700}
+    .project h3{margin:0 0 8px;color:#d9f7ff}.project p{color:var(--muted);margin:0 0 15px}
+    .tag{display:inline-block;color:var(--cyan);font-size:12px;border:1px solid rgba(86,215,232,.25);padding:4px 9px;border-radius:30px;margin:3px 4px 0 0}
+    .contact-links{display:flex;flex-wrap:wrap;gap:12px;margin-top:18px}
+    .contact-links a{color:#9bd8ff;border-bottom:1px solid rgba(69,164,255,.35)}
+    footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-size:13px;text-align:center;background:rgba(4,12,25,.5)}
+    @media(max-width:760px){.hero{grid-template-columns:1fr;text-align:center;padding:65px 0 45px}.lead{margin:auto}.actions{justify-content:center}.skills,.projects{grid-template-columns:1fr}.navlinks{gap:12px;font-size:12px}.brand{font-size:14px}.ai-core{width:210px}}
+    @media(prefers-reduced-motion:reduce){*,*:before,*:after{animation-duration:.01ms!important;animation-iteration-count:1!important;scroll-behavior:auto!important}}
+  </style>
+</head>
+<body>
+  <div class="tech-bg" aria-hidden="true">
+    <i class="orb"></i><i class="orb"></i><i class="orb"></i><i class="orb"></i><i class="orb"></i>
+  </div>
+  <header><div class="wrap"><nav aria-label="Main navigation">
+    <a class="brand" href="#home">AHMED <span>OSAMA</span></a>
+    <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#contact">Contact</a></div>
+  </nav></div></header>
+  <main><div class="wrap">
+    <section class="hero" id="home">
+      <div>
+        <div class="eyebrow">AI Engineering • Python • Technology</div>
+        <h1>Ahmed Osama<br><span>Mahmoud</span></h1>
+        <p class="lead">AI Engineering Student at Elsewedy University of Technology (SUT) | Python Developer</p>
+        <p class="lead">I enjoy building practical software projects, exploring artificial intelligence, and learning how technology can solve everyday problems.</p>
+        <div class="actions"><a class="btn" href="#projects">Explore My Projects</a><a class="btn secondary" href="#contact">Contact Me</a></div>
+      </div>
+      <div class="ai-core" aria-label="Animated AI-inspired graphic"><div class="ai-symbol">AI</div></div>
+    </section>
+    <section id="about"><div class="panel">
+      <h2 class="section-title">About Me</h2><p class="section-sub">A little introduction</p>
+      <p>My name is Ahmed Osama Mahmoud. I am an AI Engineering student at Elsewedy University of Technology (SUT), interested in Python programming, Artificial Intelligence, and software development. I focus on learning by building projects and improving my problem-solving skills.</p>
+    </div></section>
+    <section id="skills"><h2 class="section-title">Skills & Interests</h2><p class="section-sub">Technologies I am learning and working with</p>
+      <div class="skills"><div class="skill">Python Programming</div><div class="skill">Artificial Intelligence</div><div class="skill">Arduino & Electronics</div></div>
+    </section>
+    <section id="projects"><h2 class="section-title">Featured Projects</h2><p class="section-sub">Some of the projects I have worked on</p>
+      <div class="projects">
+        <article class="panel project"><h3>Engez — University Food Pickup</h3><p>A desktop app concept that lets students order food from campus restaurants and pick it up without waiting in a queue. Built with Python and CustomTkinter, with JSON data storage.</p><span class="tag">Python</span><span class="tag">CustomTkinter</span><span class="tag">JSON</span></article>
+        <article class="panel project"><h3>Student Grade Management System</h3><p>A Python project designed to organize student information and manage grades in a clear, structured way.</p><span class="tag">Python</span><span class="tag">Data Management</span></article>
+        <article class="panel project"><h3>Arduino Solar Energy Project</h3><p>An educational electronics project exploring solar energy concepts and Arduino-based connections and experiments.</p><span class="tag">Arduino</span><span class="tag">Electronics</span><span class="tag">Solar Energy</span></article>
+      </div>
+    </section>
+    <section id="contact"><div class="panel"><h2 class="section-title">Let's Connect</h2><p class="section-sub">For projects, collaboration, or professional connections</p>
+      <div class="contact-links"><a href="mailto:ahmedhod500@gmail.com">Email</a><a href="https://www.linkedin.com/in/ahmed-osama-509026432/" target="_blank" rel="noopener noreferrer">LinkedIn</a><a href="https://github.com/ahmedhod500-prog" target="_blank" rel="noopener noreferrer">GitHub</a></div>
+    </div></section>
+  </div></main>
+  <footer>© 2026 Ahmed Osama Mahmoud. All rights reserved.</footer>
+<style>#ai-bg{position:fixed;inset:0;width:100%;height:100%;z-index:-1;pointer-events:none}body{background:transparent!important}html{background:#050b18}</style>
+<canvas id="ai-bg" aria-hidden="true"></canvas>
+<script>
+(()=>{const c=document.getElementById('ai-bg'),x=c.getContext('2d'),still=matchMedia('(prefers-reduced-motion: reduce)').matches;let w,h,p=[];
+function size(){const nw=innerWidth,nh=innerHeight;if(nw===w&&Math.abs(nh-h)<150)return;w=c.width=nw;h=c.height=nh;p=Array.from({length:Math.min(160,w*h/5000|0)},()=>({x:Math.random()*w,y:Math.random()*h,a:(Math.random()-.5)*.8,b:(Math.random()-.5)*.8}));if(still)draw()}
+function draw(){x.clearRect(0,0,w,h);p.forEach((n,i)=>{if(!still){n.x+=n.a;n.y+=n.b;if(n.x<0||n.x>w)n.a*=-1;if(n.y<0||n.y>h)n.b*=-1}
+for(let j=i+1;j<p.length;j++){const m=p[j],d=Math.hypot(n.x-m.x,n.y-m.y);if(d<120){x.strokeStyle=`rgba(56,189,248,${(1-d/120)*.75})`;x.lineWidth=1.3;x.beginPath();x.moveTo(n.x,n.y);x.lineTo(m.x,m.y);x.stroke()}}
+x.fillStyle='#a5f3fc';x.beginPath();x.arc(n.x,n.y,2.8,0,7);x.fill()})}
+function loop(){draw();requestAnimationFrame(loop)}
+addEventListener('resize',size);size();if(!still)loop()})();
+</script>
+<style>
+a{color:#8fdcff;text-decoration:none}a.btn{color:#fff}
+.panel,.skill{transition:transform .25s,box-shadow .25s}
+.panel:hover,.panel:active,.skill:hover,.skill:active{transform:translateY(-6px);box-shadow:0 0 24px #48aaff66}
+</style>
+</body>
+</html>
